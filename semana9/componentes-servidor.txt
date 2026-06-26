@@ -1,0 +1,14 @@
+Sistema operativo:
+Administra recursos y permite que el servidor funcione.
+
+Node.js:
+Entorno que ejecuta JavaScript en el servidor.
+
+Aplicación server.js:
+Archivo con el código que define rutas y respuestas.
+
+Puerto:
+Canal de comunicación donde el servidor escucha solicitudes.
+
+Logs:
+Registros que guardan eventos y ayudan a detectar errores.
